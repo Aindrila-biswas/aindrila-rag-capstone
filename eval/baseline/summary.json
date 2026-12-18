@@ -1,0 +1,18 @@
+{
+    "total_questions": 15,
+    "attempted_questions": 15,
+    "successful_runs": 15,
+    "errors": 0,
+    "refusal_accuracy_percent": 73.33,
+    "out_of_scope_refusal_percent": 100.0,
+    "citation_validity_percent": 66.67,
+    "source_match_percent": 66.67,
+    "page_match_percent": null,
+    "section_match_percent": null,
+    "exact_citation_match_percent": null,
+    "exact_citation_cases_scored": 0,
+    "average_retrieval_latency_seconds": 3.092,
+    "average_total_latency_seconds": 98.01,
+    "average_total_tokens": 2421,
+    "cumulative_tokens": 36315
+}

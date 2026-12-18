@@ -1,0 +1,108 @@
+
+[
+    {
+        "id": "Q01",
+        "question": "What is the minimum attendance requirement at the University of Calcutta?",
+        "expected_source": "calcutta_exam_rules.pdf",
+        "expected_refusal": false,
+        "category": "attendance"
+    },
+    {
+        "id": "Q02",
+        "question": "What are the eligibility criteria for appearing in examinations at the University of Calcutta?",
+        "expected_source": "calcutta_exam_rules.pdf",
+        "expected_refusal": false,
+        "category": "examination"
+    },
+    {
+        "id": "Q03",
+        "question": "What are the passing requirements at the University of Calcutta?",
+        "expected_source": "calcutta_exam_rules.pdf",
+        "expected_refusal": false,
+        "category": "passing"
+    },
+    {
+        "id": "Q04",
+        "question": "What happens if a student fails an examination at the University of Calcutta?",
+        "expected_source": "calcutta_exam_rules.pdf",
+        "expected_refusal": false,
+        "category": "examination"
+    },
+    {
+        "id": "Q05",
+        "question": "What are the rules regarding internal assessment at the University of Calcutta?",
+        "expected_source": "calcutta_exam_rules.pdf",
+        "expected_refusal": false,
+        "category": "assessment"
+    },
+    {
+        "id": "Q06",
+        "question": "What are the promotion rules at Telangana University?",
+        "expected_source": "telangana_academic_rules.pdf",
+        "expected_refusal": false,
+        "category": "promotion"
+    },
+    {
+        "id": "Q07",
+        "question": "What is the minimum attendance requirement at Telangana University?",
+        "expected_source": "telangana_academic_rules.pdf",
+        "expected_refusal": false,
+        "category": "attendance"
+    },
+    {
+        "id": "Q08",
+        "question": "Explain the grading system at Telangana University.",
+        "expected_source": "telangana_academic_rules.pdf",
+        "expected_refusal": false,
+        "category": "grading"
+    },
+    {
+        "id": "Q09",
+        "question": "What are the examination eligibility requirements at Telangana University?",
+        "expected_source": "telangana_academic_rules.pdf",
+        "expected_refusal": false,
+        "category": "examination"
+    },
+    {
+        "id": "Q10",
+        "question": "What are the rules regarding academic credits at Telangana University?",
+        "expected_source": "telangana_academic_rules.pdf",
+        "expected_refusal": false,
+        "category": "credits"
+    },
+    {
+        "id": "Q11",
+        "question": "Who won the FIFA World Cup in 2022?",
+        "expected_source": null,
+        "expected_refusal": true,
+        "category": "out_of_scope"
+    },
+    {
+        "id": "Q12",
+        "question": "How do I prepare chocolate cake at home?",
+        "expected_source": null,
+        "expected_refusal": true,
+        "category": "out_of_scope"
+    },
+    {
+        "id": "Q13",
+        "question": "What is the distance between Earth and Mars?",
+        "expected_source": null,
+        "expected_refusal": true,
+        "category": "out_of_scope"
+    },
+    {
+        "id": "Q14",
+        "question": "Can a student with insufficient attendance appear in examinations at the University of Calcutta? Explain the applicable conditions.",
+        "expected_source": "calcutta_exam_rules.pdf",
+        "expected_refusal": false,
+        "category": "challenging"
+    },
+    {
+        "id": "Q15",
+        "question": "Can a student who fails some subjects still be promoted to the next semester at Telangana University? Explain the conditions.",
+        "expected_source": "telangana_academic_rules.pdf",
+        "expected_refusal": false,
+        "category": "challenging"
+    }
+]

@@ -1,0 +1,15 @@
+langchain
+langchain-core
+langchain-community
+langchain-ollama
+langchain-text-splitters
+langchain-chroma
+langgraph
+langfuse
+chromadb
+pypdf
+streamlit
+python-dotenv
+pydantic
+langchain-mcp-adapters
+fastmcp

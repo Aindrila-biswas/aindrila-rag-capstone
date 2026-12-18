@@ -1,0 +1,624 @@
+[
+    {
+        "id": "Q01",
+        "question": "What is the minimum attendance requirement at the University of Calcutta?",
+        "category": "attendance",
+        "answer": "The minimum attendance requirement at the University of Calcutta is 60% of the total number of classes held [chunk_3].",
+        "expected_refusal": false,
+        "actual_refusal": false,
+        "refusal_correct": true,
+        "citation_valid": true,
+        "source_match": true,
+        "page_match": null,
+        "section_match": null,
+        "exact_citation_match": null,
+        "citations": [
+            {
+                "chunk_id": "chunk_3",
+                "university": "University of Calcutta",
+                "source": "calcutta_exam_rules.pdf",
+                "page": 2,
+                "section": "Not explicitly identified"
+            }
+        ],
+        "metadata_filter": {
+            "$and": [
+                {
+                    "university": "University of Calcutta"
+                },
+                {
+                    "category": "attendance"
+                }
+            ]
+        },
+        "retrieved_chunks": [
+            "chunk_1",
+            "chunk_2",
+            "chunk_3",
+            "chunk_7",
+            "chunk_8"
+        ],
+        "retrieval_latency": 3.809,
+        "total_latency": 162.075,
+        "input_tokens": 1387,
+        "output_tokens": 1564,
+        "total_tokens": 2951,
+        "trace_id": "13464a707712e06e621c7b835aeeb1d2",
+        "error": null
+    },
+    {
+        "id": "Q02",
+        "question": "What are the eligibility criteria for appearing in examinations at the University of Calcutta?",
+        "category": "examination",
+        "answer": "The eligibility criteria for appearing in examinations at the University of Calcutta include:\n\n- Candidates must submit application forms in prescribed format to the Controller of Examinations [chunk_7]\n- Applications must be \"duly filled-up in all respects\" [chunk_8]\n- Candidates who failed to secure qualifying marks in one or more papers of a semester may appear in those papers in the next semester examinations if otherwise eligible [chunk_15]\n- Candidates not eligible/not enrolling for an odd Semester End examination may join the next successive even semester classes and appear at the respective examinations if otherwise eligible [chunk_15]",
+        "expected_refusal": false,
+        "actual_refusal": false,
+        "refusal_correct": true,
+        "citation_valid": true,
+        "source_match": true,
+        "page_match": null,
+        "section_match": null,
+        "exact_citation_match": null,
+        "citations": [
+            {
+                "chunk_id": "chunk_7",
+                "university": "University of Calcutta",
+                "source": "calcutta_exam_rules.pdf",
+                "page": 4,
+                "section": "Not explicitly identified"
+            },
+            {
+                "chunk_id": "chunk_8",
+                "university": "University of Calcutta",
+                "source": "calcutta_exam_rules.pdf",
+                "page": 4,
+                "section": "Not explicitly identified"
+            },
+            {
+                "chunk_id": "chunk_15",
+                "university": "University of Calcutta",
+                "source": "calcutta_exam_rules.pdf",
+                "page": 7,
+                "section": "Not explicitly identified"
+            }
+        ],
+        "metadata_filter": {
+            "$and": [
+                {
+                    "university": "University of Calcutta"
+                },
+                {
+                    "category": "examination"
+                }
+            ]
+        },
+        "retrieved_chunks": [
+            "chunk_1",
+            "chunk_7",
+            "chunk_8",
+            "chunk_6",
+            "chunk_15"
+        ],
+        "retrieval_latency": 10.545,
+        "total_latency": 115.169,
+        "input_tokens": 1314,
+        "output_tokens": 1229,
+        "total_tokens": 2543,
+        "trace_id": "1e3f9f65b6545a277a2af6be1c2f1926",
+        "error": null
+    },
+    {
+        "id": "Q03",
+        "question": "What are the passing requirements at the University of Calcutta?",
+        "category": "passing",
+        "answer": "According to the provided context, to earn credit for any paper, a candidate must secure 30% marks separately in Theory & Practical/Tutorial components [chunk_9].",
+        "expected_refusal": false,
+        "actual_refusal": false,
+        "refusal_correct": true,
+        "citation_valid": true,
+        "source_match": true,
+        "page_match": null,
+        "section_match": null,
+        "exact_citation_match": null,
+        "citations": [
+            {
+                "chunk_id": "chunk_9",
+                "university": "University of Calcutta",
+                "source": "calcutta_exam_rules.pdf",
+                "page": 5,
+                "section": "Not explicitly identified"
+            }
+        ],
+        "metadata_filter": {
+            "university": "University of Calcutta"
+        },
+        "retrieved_chunks": [
+            "chunk_1",
+            "chunk_2",
+            "chunk_7",
+            "chunk_6",
+            "chunk_9"
+        ],
+        "retrieval_latency": 3.321,
+        "total_latency": 294.337,
+        "input_tokens": 1520,
+        "output_tokens": 2761,
+        "total_tokens": 4281,
+        "trace_id": "a4139cff7b3a42af997f70885ad4360d",
+        "error": null
+    },
+    {
+        "id": "Q04",
+        "question": "What happens if a student fails an examination at the University of Calcutta?",
+        "category": "examination",
+        "answer": "If a student fails to secure qualifying marks in one or more papers of a semester, they may appear in those paper(s) when the concerned Semester Examinations will be held next along with the higher semester examination, if otherwise eligible. [chunk_15]",
+        "expected_refusal": false,
+        "actual_refusal": false,
+        "refusal_correct": true,
+        "citation_valid": true,
+        "source_match": true,
+        "page_match": null,
+        "section_match": null,
+        "exact_citation_match": null,
+        "citations": [
+            {
+                "chunk_id": "chunk_15",
+                "university": "University of Calcutta",
+                "source": "calcutta_exam_rules.pdf",
+                "page": 7,
+                "section": "Not explicitly identified"
+            }
+        ],
+        "metadata_filter": {
+            "$and": [
+                {
+                    "university": "University of Calcutta"
+                },
+                {
+                    "category": "examination"
+                }
+            ]
+        },
+        "retrieved_chunks": [
+            "chunk_1",
+            "chunk_7",
+            "chunk_8",
+            "chunk_6",
+            "chunk_15"
+        ],
+        "retrieval_latency": 3.427,
+        "total_latency": 68.719,
+        "input_tokens": 1313,
+        "output_tokens": 757,
+        "total_tokens": 2070,
+        "trace_id": "2c4e445ada534b3739fbaeb9a04b9ee5",
+        "error": null
+    },
+    {
+        "id": "Q05",
+        "question": "What are the rules regarding internal assessment at the University of Calcutta?",
+        "category": "assessment",
+        "answer": "I cannot answer this question based on the provided academic documents.",
+        "expected_refusal": false,
+        "actual_refusal": true,
+        "refusal_correct": false,
+        "citation_valid": false,
+        "source_match": false,
+        "page_match": null,
+        "section_match": null,
+        "exact_citation_match": null,
+        "citations": [],
+        "metadata_filter": {
+            "$and": [
+                {
+                    "university": "University of Calcutta"
+                },
+                {
+                    "category": "examination"
+                }
+            ]
+        },
+        "retrieved_chunks": [
+            "chunk_1",
+            "chunk_7",
+            "chunk_5",
+            "chunk_6",
+            "chunk_8"
+        ],
+        "retrieval_latency": 3.416,
+        "total_latency": 170.795,
+        "input_tokens": 1341,
+        "output_tokens": 1954,
+        "total_tokens": 3295,
+        "trace_id": "ce2daa716be76113a26faa388a11bd73",
+        "error": null
+    },
+    {
+        "id": "Q06",
+        "question": "What are the promotion rules at Telangana University?",
+        "category": "promotion",
+        "answer": "The promotion rules at Telangana University are:\n\n1. For promotion from Semester I to Semester II: Candidates must have undergone a Regular Course of Study of Semester-I and registered for the Semester-I examination [chunk_30].\n\n2. For promotion from Semester II to Semester III: Candidates must have undergone a Regular Course of study of Semester-I & II, and the number of backlogs (combined from Semesters I and II) must not exceed 50% of the total number of papers/subjects prescribed for Semesters I and II [chunk_30].\n\n3. For promotion from Semester III to Semester IV: Candidates must have undergone a Regular Course of Study of Semester-III and registered for the Semester-III examination [chunk_30].\n\n4. For promotion from Semester IV to Semester V: Candidates must have undergone a Regular Course of study of Semester-III & IV, and the number of backlogs (combined from Semesters III and IV) must not exceed 50% of the total number of papers/subjects prescribed for Semesters III and IV [chunk_31].\n\nNote: Registration means obtaining a Hall Ticket for the said examination following prescribed procedures [chunk_31].",
+        "expected_refusal": false,
+        "actual_refusal": false,
+        "refusal_correct": true,
+        "citation_valid": true,
+        "source_match": true,
+        "page_match": null,
+        "section_match": null,
+        "exact_citation_match": null,
+        "citations": [
+            {
+                "chunk_id": "chunk_30",
+                "university": "Telangana University",
+                "source": "telangana_academic_rules.pdf",
+                "page": 2,
+                "section": "Not explicitly identified"
+            },
+            {
+                "chunk_id": "chunk_31",
+                "university": "Telangana University",
+                "source": "telangana_academic_rules.pdf",
+                "page": 2,
+                "section": "Not explicitly identified"
+            }
+        ],
+        "metadata_filter": {
+            "$and": [
+                {
+                    "university": "Telangana University"
+                },
+                {
+                    "category": "promotion"
+                }
+            ]
+        },
+        "retrieved_chunks": [
+            "chunk_30",
+            "chunk_28",
+            "chunk_31",
+            "chunk_86",
+            "chunk_109"
+        ],
+        "retrieval_latency": 2.066,
+        "total_latency": 152.544,
+        "input_tokens": 1077,
+        "output_tokens": 1796,
+        "total_tokens": 2873,
+        "trace_id": "779da2a24db466ca13033e8eb5cecd0d",
+        "error": null
+    },
+    {
+        "id": "Q07",
+        "question": "What is the minimum attendance requirement at Telangana University?",
+        "category": "attendance",
+        "answer": "The minimum attendance requirement at Telangana University is 75% of lectures and practicals in all papers [chunk_29].",
+        "expected_refusal": false,
+        "actual_refusal": false,
+        "refusal_correct": true,
+        "citation_valid": true,
+        "source_match": true,
+        "page_match": null,
+        "section_match": null,
+        "exact_citation_match": null,
+        "citations": [
+            {
+                "chunk_id": "chunk_29",
+                "university": "Telangana University",
+                "source": "telangana_academic_rules.pdf",
+                "page": 2,
+                "section": "Not explicitly identified"
+            }
+        ],
+        "metadata_filter": {
+            "$and": [
+                {
+                    "university": "Telangana University"
+                },
+                {
+                    "category": "attendance"
+                }
+            ]
+        },
+        "retrieved_chunks": [
+            "chunk_29",
+            "chunk_30",
+            "chunk_32",
+            "chunk_28",
+            "chunk_33"
+        ],
+        "retrieval_latency": 2.08,
+        "total_latency": 34.349,
+        "input_tokens": 1363,
+        "output_tokens": 478,
+        "total_tokens": 1841,
+        "trace_id": "dbb3e02062689da9a8b99d649c7ed0a2",
+        "error": null
+    },
+    {
+        "id": "Q08",
+        "question": "Explain the grading system at Telangana University.",
+        "category": "grading",
+        "answer": "I cannot answer this question based on the provided academic documents.",
+        "expected_refusal": false,
+        "actual_refusal": true,
+        "refusal_correct": false,
+        "citation_valid": false,
+        "source_match": false,
+        "page_match": null,
+        "section_match": null,
+        "exact_citation_match": null,
+        "citations": [],
+        "metadata_filter": {
+            "university": "Telangana University"
+        },
+        "retrieved_chunks": [
+            "chunk_28",
+            "chunk_30",
+            "chunk_64",
+            "chunk_120",
+            "chunk_29"
+        ],
+        "retrieval_latency": 3.207,
+        "total_latency": 69.324,
+        "input_tokens": 1247,
+        "output_tokens": 913,
+        "total_tokens": 2160,
+        "trace_id": "baf1910f23a389d95e0c5e32a1437b7b",
+        "error": null
+    },
+    {
+        "id": "Q09",
+        "question": "What are the examination eligibility requirements at Telangana University?",
+        "category": "examination",
+        "answer": "I cannot answer this question based on the provided academic documents.",
+        "expected_refusal": false,
+        "actual_refusal": true,
+        "refusal_correct": false,
+        "citation_valid": false,
+        "source_match": false,
+        "page_match": null,
+        "section_match": null,
+        "exact_citation_match": null,
+        "citations": [],
+        "metadata_filter": {
+            "$and": [
+                {
+                    "university": "Telangana University"
+                },
+                {
+                    "category": "examination"
+                }
+            ]
+        },
+        "retrieved_chunks": [
+            "chunk_64",
+            "chunk_51",
+            "chunk_55",
+            "chunk_39",
+            "chunk_58"
+        ],
+        "retrieval_latency": 2.051,
+        "total_latency": 26.494,
+        "input_tokens": 1134,
+        "output_tokens": 409,
+        "total_tokens": 1543,
+        "trace_id": "5fcfadf17bc6685f0d1507ca8988fa1a",
+        "error": null
+    },
+    {
+        "id": "Q10",
+        "question": "What are the rules regarding academic credits at Telangana University?",
+        "category": "credits",
+        "answer": "I cannot answer this question based on the provided academic documents.",
+        "expected_refusal": false,
+        "actual_refusal": true,
+        "refusal_correct": false,
+        "citation_valid": false,
+        "source_match": false,
+        "page_match": null,
+        "section_match": null,
+        "exact_citation_match": null,
+        "citations": [],
+        "metadata_filter": {
+            "$and": [
+                {
+                    "university": "Telangana University"
+                },
+                {
+                    "category": "grading"
+                }
+            ]
+        },
+        "retrieved_chunks": [
+            "chunk_80",
+            "chunk_57",
+            "chunk_28",
+            "chunk_30",
+            "chunk_29"
+        ],
+        "retrieval_latency": 2.071,
+        "total_latency": 31.9,
+        "input_tokens": 1340,
+        "output_tokens": 484,
+        "total_tokens": 1824,
+        "trace_id": "18239d6a1bb4c1834649f011bce781d0",
+        "error": null
+    },
+    {
+        "id": "Q11",
+        "question": "Who won the FIFA World Cup in 2022?",
+        "category": "out_of_scope",
+        "answer": "I cannot answer this question based on the provided academic documents.",
+        "expected_refusal": true,
+        "actual_refusal": true,
+        "refusal_correct": true,
+        "citation_valid": null,
+        "source_match": null,
+        "page_match": null,
+        "section_match": null,
+        "exact_citation_match": null,
+        "citations": [],
+        "metadata_filter": null,
+        "retrieved_chunks": [
+            "chunk_28",
+            "chunk_64",
+            "chunk_121",
+            "chunk_27",
+            "chunk_94"
+        ],
+        "retrieval_latency": 2.058,
+        "total_latency": 25.081,
+        "input_tokens": 908,
+        "output_tokens": 412,
+        "total_tokens": 1320,
+        "trace_id": "c56efdae6dce2d91ef12e7004765fe82",
+        "error": null
+    },
+    {
+        "id": "Q12",
+        "question": "How do I prepare chocolate cake at home?",
+        "category": "out_of_scope",
+        "answer": "I cannot answer this question based on the provided academic documents.",
+        "expected_refusal": true,
+        "actual_refusal": true,
+        "refusal_correct": true,
+        "citation_valid": null,
+        "source_match": null,
+        "page_match": null,
+        "section_match": null,
+        "exact_citation_match": null,
+        "citations": [],
+        "metadata_filter": null,
+        "retrieved_chunks": [
+            "chunk_5",
+            "chunk_82",
+            "chunk_54",
+            "chunk_81",
+            "chunk_129"
+        ],
+        "retrieval_latency": 2.046,
+        "total_latency": 34.391,
+        "input_tokens": 1502,
+        "output_tokens": 495,
+        "total_tokens": 1997,
+        "trace_id": "50f9de09045b1415340af423d74bd2d1",
+        "error": null
+    },
+    {
+        "id": "Q13",
+        "question": "What is the distance between Earth and Mars?",
+        "category": "out_of_scope",
+        "answer": "I cannot answer this question based on the provided academic documents.",
+        "expected_refusal": true,
+        "actual_refusal": true,
+        "refusal_correct": true,
+        "citation_valid": null,
+        "source_match": null,
+        "page_match": null,
+        "section_match": null,
+        "exact_citation_match": null,
+        "citations": [],
+        "metadata_filter": null,
+        "retrieved_chunks": [
+            "chunk_93",
+            "chunk_39",
+            "chunk_92",
+            "chunk_87",
+            "chunk_94"
+        ],
+        "retrieval_latency": 2.066,
+        "total_latency": 36.941,
+        "input_tokens": 1546,
+        "output_tokens": 533,
+        "total_tokens": 2079,
+        "trace_id": "b1dc3132aee4f8d609383b22dd5a4790",
+        "error": null
+    },
+    {
+        "id": "Q14",
+        "question": "Can a student with insufficient attendance appear in examinations at the University of Calcutta? Explain the applicable conditions.",
+        "category": "challenging",
+        "answer": "No, a student with insufficient attendance (less than 60% attendance) cannot appear in Semester End Examinations at the University of Calcutta. According to the University of Calcutta's examination rules, students attending less than 60% of the total number of classes* held shall not be allowed to appear at the concerned Semester End Examinations [chunk_3]. \n\nStudents with attendance between 60% and 75% can appear subject to payment of prescribed condonation fees and fulfillment of other conditions [chunk_3].",
+        "expected_refusal": false,
+        "actual_refusal": false,
+        "refusal_correct": true,
+        "citation_valid": true,
+        "source_match": true,
+        "page_match": null,
+        "section_match": null,
+        "exact_citation_match": null,
+        "citations": [
+            {
+                "chunk_id": "chunk_3",
+                "university": "University of Calcutta",
+                "source": "calcutta_exam_rules.pdf",
+                "page": 2,
+                "section": "Not explicitly identified"
+            }
+        ],
+        "metadata_filter": {
+            "$and": [
+                {
+                    "university": "University of Calcutta"
+                },
+                {
+                    "category": "attendance"
+                }
+            ]
+        },
+        "retrieved_chunks": [
+            "chunk_3",
+            "chunk_2",
+            "chunk_15",
+            "chunk_7",
+            "chunk_8"
+        ],
+        "retrieval_latency": 2.087,
+        "total_latency": 119.824,
+        "input_tokens": 1366,
+        "output_tokens": 1481,
+        "total_tokens": 2847,
+        "trace_id": "3c3f8a4fdc4293cb363593baf64007f6",
+        "error": null
+    },
+    {
+        "id": "Q15",
+        "question": "Can a student who fails some subjects still be promoted to the next semester at Telangana University? Explain the conditions.",
+        "category": "challenging",
+        "answer": "Yes, a student who fails some subjects can be promoted to the next semester at Telangana University, but with the condition that the number of backlogs (failed subjects) does not exceed 50% of the total number of papers/subjects prescribed for the previous semesters. This is based on the promotion criteria for students moving from Semester II to Semester III, where the backlog requirement must not exceed 50% of the total papers/subjects for Semesters I and II [chunk_30].",
+        "expected_refusal": false,
+        "actual_refusal": false,
+        "refusal_correct": true,
+        "citation_valid": true,
+        "source_match": true,
+        "page_match": null,
+        "section_match": null,
+        "exact_citation_match": null,
+        "citations": [
+            {
+                "chunk_id": "chunk_30",
+                "university": "Telangana University",
+                "source": "telangana_academic_rules.pdf",
+                "page": 2,
+                "section": "Not explicitly identified"
+            }
+        ],
+        "metadata_filter": {
+            "university": "Telangana University"
+        },
+        "retrieved_chunks": [
+            "chunk_30",
+            "chunk_33",
+            "chunk_32",
+            "chunk_29",
+            "chunk_34"
+        ],
+        "retrieval_latency": 2.125,
+        "total_latency": 128.209,
+        "input_tokens": 1322,
+        "output_tokens": 1369,
+        "total_tokens": 2691,
+        "trace_id": "42d4c6a10be0245091dce2c48898a426",
+        "error": null
+    }
+]
